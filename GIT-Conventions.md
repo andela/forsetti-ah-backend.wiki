@@ -6,7 +6,7 @@ The following conventions will help uniformity in our GIT workflow
 
 Branches created should be named using the following format:
 
->{issue type}/{pivotal tracker id}-{issue summary}
+>{issue type}-{pivotal tracker id}-{issue summary}
 
 *issue type* -  Indicates the context of the branch and should be one of:
 
@@ -21,7 +21,7 @@ Branches created should be named using the following format:
 
 **Example**
 
-> story/111504508-resources-rest-endpoints
+> story-111504508-resources-rest-endpoints
 
 ***
 
