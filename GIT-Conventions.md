@@ -216,3 +216,9 @@ Stable CI setup will make it easy to integrate our code while ensuring that all 
 
 Acceptance Criteria:
 Working CI integration with circle CI.
+
+```
+
+***
+
+These GIT conventions Wiki is mainly abstracted from [GIT conversions](https://github.com/andela/engineering-playbook/tree/master/5.%20Developing/Conventions#branch-naming)
